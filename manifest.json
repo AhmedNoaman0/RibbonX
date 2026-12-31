@@ -1,0 +1,10 @@
+{
+  "id": "manual-paragraph-direction",
+  "name": "RibbonX",
+  "version": "1.3.0",
+  "minAppVersion": "1.6.0",
+  "description": "Selected text and paragraph formatting with compact font family, size, color and alignment controls and customizable favorites.",
+  "author": "AhmedNoaman0",
+  "isDesktopOnly": false,
+  "authorUrl": "https://github.com/AhmedNoaman0"
+}
